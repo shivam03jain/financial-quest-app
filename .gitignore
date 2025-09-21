@@ -1,0 +1,11 @@
+# Node / Frontend
+frontend/node_modules
+frontend/dist
+frontend/.env
+
+# Go / Backend
+backend/app # Or whatever you name your compiled binary
+backend/.env
+
+# OS-specific
+.DS_Store
